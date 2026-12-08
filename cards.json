@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "健康不平等",
+    "en": "Health Inequality",
+    "source": "社會學與台灣社會 第11章；健康社會行為學 p.276–277",
+    "answer": "由社會不平等所造成的健康差距；關注可避免、不公平的差距。\n機制：社會條件 → 風險暴露及資源取得差異 → 健康差距。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 2,
+    "name": "健康社會梯度",
+    "en": "Social Gradient in Health",
+    "source": "健康社會行為學 p.277",
+    "answer": "健康狀況隨社經地位呈現階梯式差異，不只存在於最富與最窮者。\n辨識：整個階層分布；Whitehall 研究。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 3,
+    "name": "社經地位",
+    "en": "Socioeconomic Status",
+    "source": "健康社會行為學 p.278",
+    "answer": "個體在社會分層中的位置及所擁有的資源。\n指標：所得、財富、教育、職業；絕對、相對與主觀指標。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 4,
+    "name": "根本原因理論",
+    "en": "Fundamental Cause Theory",
+    "source": "健康社會行為學 p.279–280",
+    "answer": "Link 與 Phelan：社經優勢者可運用彈性資源規避不同健康風險，使健康差距在疾病與機制改變後仍持續。\n錢、知、權、望、人：金錢、知識、權力、聲望、有利社會連結。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 5,
+    "name": "健康的社會決定因素",
+    "en": "Social Determinants of Health",
+    "source": "健康社會行為學 p.288–289",
+    "answer": "社會、經濟與政治條件如何形塑健康。\n結構性因素 → 中介性因素（物質、心理社會、行為、生理、醫療體系）→ 健康結果。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 6,
+    "name": "受害者責備",
+    "en": "Victim Blaming",
+    "source": "社會學與台灣社會 第11章",
+    "answer": "將健康問題歸責於個人，忽略限制其行為與資源取得的社會結構。\n辨識：責任歸因，而非單純指出行為風險。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 7,
+    "name": "生命週期模式",
+    "en": "Life Course Model",
+    "source": "健康社會行為學 p.278–279",
+    "answer": "不同生命階段的社經條件與風險暴露影響日後健康。\n關鍵／敏感時期：暴露時點；累積風險：長期累積；風險鏈：因果連鎖。\n反向因果：健康反過來影響社經地位。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 8,
+    "name": "絕對所得效應",
+    "en": "Absolute Income Effect",
+    "source": "健康社會行為學 p.285",
+    "answer": "所得增加可能改善健康，但邊際健康效益遞減。\n相同金額增加時，低所得者可能獲得較大效益；固定總所得下，更均等分配可能改善平均健康。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 9,
+    "name": "相對所得假說",
+    "en": "Relative Income Hypothesis",
+    "source": "健康社會行為學 p.285",
+    "answer": "相對所得位置可能透過社會比較、相對剝奪感及心理社會壓力影響健康。\n辨識：比較關係，而非僅看實際金額。",
+    "day": 1,
+    "known": false
+  },
+  {
+    "id": 10,
+    "name": "所得不平等的脈絡效應",
+    "en": "Contextual Effect of Income Inequality",
+    "source": "健康社會行為學 p.285–286",
+    "answer": "Wilkinson、Pickett：社會所得不平等可能透過社會情境影響各階層健康。\n凝、公、安：凝聚力下降、公共服務不足、社會分裂與不安全感。\n實證因果仍有待釐清。",
+    "day": 1,
+    "known": false
+  }
+]
